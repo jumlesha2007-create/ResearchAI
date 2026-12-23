@@ -1,0 +1,6 @@
+{
+  "name": "ResearchAI — Scientific Research Automation Platform",
+  "description": "AI-Powered Scientific Research Automation & Multi-Agent Collaboration Platform frontend workspace for literature discovery, dataset analysis, hypothesis design, statistical evaluation, and report generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
